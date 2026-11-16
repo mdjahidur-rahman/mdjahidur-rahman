@@ -22,7 +22,7 @@ I'm a recent Computer Science graduate from the **University of New Brunswick (J
 Bachelor of Science – Computer Science, Jan 2020 – Jan 2025  
 - CGPA: 3.60 / 4.30  
 - **Edwin Jacob Scholarship** for Academic Excellence (2021-2022, 2023-2024, 2024-2025)  
-- Dean’s List (2023-2023, 2024-2025)  
+- Dean’s List (2023-2024, 2024-2025)  
 
 ---
 
