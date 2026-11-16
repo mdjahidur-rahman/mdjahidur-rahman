@@ -28,15 +28,6 @@ Bachelor of Science – Computer Science, Jan 2020 – Jan 2025
 
 ## 💼 Work Experience
 
-**Front Desk Supervisor** – Quality Inn and Suites Amsterdam, Fredericton, NB (Current)  
-- Supervise and support front desk staff to ensure smooth daily operations  
-- Oversee guest services, handling inquiries, requests, and resolving concerns efficiently  
-- Perform audit duties including balancing daily transactions and preparing operational reports  
-- Ensure accurate guest check-ins and check-outs, maintaining high service standards  
-- Monitor hotel security, safety, and property to provide a secure environment  
-- Train new front desk staff and provide ongoing guidance and coaching  
-- Ensure compliance with company policies, procedures, and brand standards 
-
 **Junior Assistant Developer** – Legislative Assembly, Fredericton, NB (Jan 2024 – Aug 2024)  
 - Developed and maintained server-side web applications using ASP.NET and C#  
 - Created dynamic user interfaces with Blazor and Razor Pages  
