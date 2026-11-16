@@ -49,8 +49,7 @@ Bachelor of Science – Computer Science, Jan 2020 – Jan 2025
 
 ## 📜 Certifications
 
-- **Google IT Support Professional Certificate** – Google Career Certificates (Aug 2025)  
-- Preparing for **ISC² CC Certification** (Cybersecurity)  
+- **Google IT Support Professional Certificate** – Google Career Certificates (Aug 2025)   
 
 ---
 
