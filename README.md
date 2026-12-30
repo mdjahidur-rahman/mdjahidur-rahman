@@ -20,6 +20,22 @@ Currently preparing for the CompTIA Security+ (SY0-701) exam in January 2027, an
 - **[PortSwigger Labs Write-ups](https://github.com/mdjahidur-rahman/portswigger-labs-writeups)** — Short write-ups of PortSwigger Web Security Academy labs: the weakness, how I found it, how I exploited it, the impact, the fix, and what a SOC would see in the logs. Topics include SQL injection, authentication, path traversal, OS command injection, file upload, CSRF, and WebSocket security.
 - **[JWT Security Lab Write-ups](https://github.com/mdjahidur-rahman/jwt-security-lab-writeups)** — Write-ups for all 9 JWT challenges in the XploitAsh lab set: `alg=none`, RS256-to-HS256 key confusion, weak secrets, `jwk` and `jku` injection, unenforced expiry, unchecked signatures, and `kid` attacks.
 
+## Experience
+
+- **Junior Assistant Developer (Co-op)** — Legislative Assembly of New Brunswick, 2024
+
+  Built and maintained a server-side web application using C# and ASP.NET.
+  Worked with an existing codebase, fixing bugs and adding features as part of a small development team.
+- **IT Service Desk Analyst (Co-op)** — Canada Revenue Agency, 2023
+
+  Provided first-line technical support to staff, troubleshooting hardware, software, and account issues.
+  Logged, prioritized, and escalated support tickets while following service desk procedures.
+- **Junior Programmer Analyst (Co-op)** — TRIUMF, 2022
+
+  Developed and tested Java EE application code as part of a programming team.
+  Read and worked within a large existing codebase, following team coding and review practices.
+
+
 ## Skills
 
 - **Languages & tools:** Python, Git/GitHub, VS Code, PowerShell, Linux (Kali)
