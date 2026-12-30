@@ -10,8 +10,8 @@ Currently preparing for the CompTIA Security+ (SY0-701) exam in January 2027, an
 
 ## Featured projects
 
-- **[HTTP Headers Scanner](https://github.com/mdjahidur-rahman/http-headers-scanner)** — Python CLI that checks six website security headers (HSTS, CSP, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy), grades each one ok / weak / missing, scores the site out of 100, and prints fix recommendations. Clean error handling for DNS, timeout, and TLS problems; certificate verification is never disabled. 38 unit tests.
-- **[SSH Brute Force Detector](https://github.com/mdjahidur-rahman/ssh-brute-force-detector)** — Parses SSH authentication logs, detects repeated failed logins from one address inside a time window, never flags trusted addresses for blocking, and prints a dry-run firewall command for a human to approve. It recommends; it never blocks on its own. 43 unit tests.
+- **[HTTP Headers Scanner](https://github.com/mdjahidur-rahman/http-headers-scanner)** — Python CLI that checks six website security headers (HSTS, CSP, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy), grades each one ok / weak / missing, scores the site out of 100, and prints fix recommendations. Clean error handling for DNS, timeout, and TLS problems; certificate verification is never disabled.
+- **[SSH Brute Force Detector](https://github.com/mdjahidur-rahman/ssh-brute-force-detector)** — Parses SSH authentication logs, detects repeated failed logins from one address inside a time window, never flags trusted addresses for blocking, and prints a dry-run firewall command for a human to approve. It recommends; it never blocks on its own.
 - **[Password Manager](https://github.com/mdjahidur-rahman/password-manager)** — Local CLI password manager. One master password unlocks an encrypted vault: Argon2id key derivation with AES-256-GCM encryption, plus a password generator and tests.
 - **[Hash Identifier](https://github.com/mdjahidur-rahman/hash_identifier)** — Identifies likely hash types (MD5, SHA-1, SHA-256, bcrypt, and more) from length and format, with ranked candidates and reasons.
 
