@@ -1,74 +1,33 @@
-# Hi, I'm Md Jahidur Rahman 👋
+# Md Jahidur Rahman Jahid
 
-I'm a recent Computer Science graduate from the **University of New Brunswick (Jan 2025)** with a strong interest in **Cybersecurity, Network Security, and Technical Analysis**. I am passionate about learning new technologies, solving real-world problems, and building secure and efficient systems.
+**IT Support Specialist | Python, Networking & Cybersecurity**
 
----
+Computer Science graduate from the University of New Brunswick (2025), based in Fredericton, New Brunswick, Canada. I build small, tested Python security tools and write up the labs I solve, so what I learn stays documented and reproducible.
 
-## 💻 Skills & Technologies
+Co-op experience as a Junior Programmer Analyst at TRIUMF, an IT Analyst at the Canada Revenue Agency, and a Junior Assistant Developer at the Legislative Assembly of New Brunswick.
 
-**Technical Skills:**  
-- Technical Troubleshooting: Hardware, software, network, and email issues  
-- Operating Systems: Windows 10/11, Linux  
-- Network Support: IP addressing, DNS, routing, VPN setup, connectivity troubleshooting  
-- Development: C#, ASP.NET, Blazor, Razor Pages, Java  
-- Tools: Git, BMC ticketing system, Active Directory, Remote Desktop, Microsoft 365 Suite, RabbitMQ  
-- Problem Analysis & Documentation: Prioritization, multitasking, technical documentation  
+Currently preparing for the CompTIA Security+ (SY0-701) exam in January 2027, and interested in IT support, SOC, and security analyst roles.
 
----
+## Featured projects
 
-## 🎓 Education
+- **[HTTP Headers Scanner](https://github.com/mdjahidur-rahman/http-headers-scanner)** — Python CLI that checks six website security headers (HSTS, CSP, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy), grades each one ok / weak / missing, scores the site out of 100, and prints fix recommendations. Clean error handling for DNS, timeout, and TLS problems; certificate verification is never disabled. 38 unit tests.
+- **[SSH Brute Force Detector](https://github.com/mdjahidur-rahman/ssh-brute-force-detector)** — Parses SSH authentication logs, detects repeated failed logins from one address inside a time window, never flags trusted addresses for blocking, and prints a dry-run firewall command for a human to approve. It recommends; it never blocks on its own. 43 unit tests.
+- **[Password Manager](https://github.com/mdjahidur-rahman/password-manager)** — Local CLI password manager. One master password unlocks an encrypted vault: Argon2id key derivation with AES-256-GCM encryption, plus a password generator and tests.
+- **[Hash Identifier](https://github.com/mdjahidur-rahman/hash_identifier)** — Identifies likely hash types (MD5, SHA-1, SHA-256, bcrypt, and more) from length and format, with ranked candidates and reasons.
 
-**University of New Brunswick, Fredericton, NB**  
-Bachelor of Science – Computer Science, Jan 2020 – Jan 2025  
-- CGPA: 3.60 / 4.30  
-- **Edwin Jacob Scholarship** for Academic Excellence (2021-2022, 2023-2024, 2024-2025)  
-- Dean’s List (2023-2024, 2024-2025)  
+## Lab write-ups
 
----
+- **[PortSwigger Labs Write-ups](https://github.com/mdjahidur-rahman/portswigger-labs-writeups)** — Short write-ups of PortSwigger Web Security Academy labs: the weakness, how I found it, how I exploited it, the impact, the fix, and what a SOC would see in the logs. Topics include SQL injection, authentication, path traversal, OS command injection, file upload, CSRF, and WebSocket security.
+- **[JWT Security Lab Write-ups](https://github.com/mdjahidur-rahman/jwt-security-lab-writeups)** — Write-ups for all 9 JWT challenges in the XploitAsh lab set: `alg=none`, RS256-to-HS256 key confusion, weak secrets, `jwk` and `jku` injection, unenforced expiry, unchecked signatures, and `kid` attacks.
 
-## 💼 Work Experience
+## Skills
 
-**Junior Assistant Developer** – Legislative Assembly, Fredericton, NB (Jan 2024 – Aug 2024)  
-- Developed and maintained server-side web applications using ASP.NET and C#  
-- Created dynamic user interfaces with Blazor and Razor Pages  
-- Implemented RabbitMQ for messaging within a case management system  
-- Integrated iCal for improved scheduling efficiency  
+- **Languages & tools:** Python, Git/GitHub, VS Code, PowerShell, Linux (Kali)
+- **Security:** Burp Suite, web application testing, log analysis, cryptography basics (hashing, AES-GCM, Argon2id)
+- **Networking:** TCP/IP, DNS, HTTP, packet analysis
+- **Certifications:** Google IT Support Professional Certificate; CompTIA Security+ (SY0-701) in progress, exam January 2027
 
-**IT Service Desk Analyst** – Canada Revenue Agency, Summerside, PEI (Jan 2023 – Aug 2023)  
-- Provided IT support for 1,500+ users using BMC ticketing and remote tools  
-- Managed Active Directory accounts, provisioning, access control, and password resets  
-- Configured and deployed laptops with enterprise software  
-- Troubleshot network, VPN, email, and hardware issues  
+## Connect
 
-**Junior Programmer Analyst** – TRIUMF, Vancouver, BC (Jan 2022 – Apr 2022)  
-- Migrated tasks from Jira projects to Jira Cloud  
-- Developed and deployed web application features  
-- Converted Net.data application to Java for improved performance  
-
----
-
-## 📜 Certifications
-
-- **Google IT Support Professional Certificate** – Google Career Certificates (Aug 2025)   
-
----
-
-## 🌱 Interests
-
-- Cybersecurity & Network Security  
-- Technical Analysis 
-
----
-
-## 📫 Connect with Me
-
-[LinkedIn](https://www.linkedin.com/in/md-jahidur/) 
-
-[Email](mailto:rahmanzahidur68@gmail.com.com)
-
----
-
-## 📊 GitHub Stats
-
-![Md Jahidur's GitHub Stats](https://github-readme-stats.vercel.app/api?username=mjahidUNB3035&show_icons=true&theme=radical)
-
+- LinkedIn: [linkedin.com/in/md-jahidur](https://www.linkedin.com/in/md-jahidur/)
+- Location: Fredericton, NB, Canada
